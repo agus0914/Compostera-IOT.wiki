@@ -11,4 +11,5 @@ Además posee de un motor de velocidad variable por PWM que actúa como mezclado
 
 ## Funcionamiento del sistema
 El sistema se encarga de realizar el sensado de Temperatura, Humedad y PH de la mezcla compostada.
+Cuando el sistema detecta que la humedad es inferior al porcentaje sugerido activa la bomba para humedecer la mezcla y el motor a baja velocidad. Contrario cuando el indice de humedad es demasiado alto y aerea la mezcla y enciende el motor para liberar humedad.
 ## Datos almacenados
