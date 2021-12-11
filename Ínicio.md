@@ -15,8 +15,11 @@ Cuando el sistema detecta que la humedad es inferior al porcentaje sugerido acti
 
 ## Datos almacenados
 Se almacenarán los datos promediados en el tiempo de humedad, PH y temperatura para poder tener registros de los mismos en el tiempo.
+Los datos se almacenan en una tabla "mediciones" en el que el tipo de datos almacenado se identifica por el campo "medición" y el valor leído se almacena en "valor"
 
-## Ampliación de proyecto 
+![](https://github.com/agus0914/Compostera-IOT/blob/0f2789a9ad94cdd30b8548d94acac6159d79fd71/imagenes-iot/sql-iot.jpeg)
+
+## Ampliación del proyecto
 * El proyecto tiene la posibilidad de ampliación de varias partes:
 * El motor mezclador pueda tener dos velocidades, una velocidad baja como mezclador y una velocidad alta como triturador de los componentes a compostar.
 * Sumar fiabilidad a los valores obtenidos al agregar una medición delta de los mismos.
